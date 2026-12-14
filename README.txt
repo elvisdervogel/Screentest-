@@ -1,18 +1,18 @@
-CUT! – The Movie Quiz · eigenständige Version
-================================================
+Screentest – The Movie Game · eigenständige Version
+=====================================================
 
-Diese 6 Dateien sind die komplette App:
-  index.html, sw.js, manifest.webmanifest, icon-180.png, icon-192.png, icon-512.png
+Die App besteht aus diesen 7 Dateien:
+  index.html, frames.js, sw.js, manifest.webmanifest, icon-180.png, icon-192.png, icon-512.png
 
-So stellst du sie auf GitHub Pages online (geht direkt auf dem iPad in Safari):
- 1. ZIP in der Dateien-App antippen, dann wird sie entpackt.
- 2. github.com öffnen, kostenloses Konto anlegen und anmelden.
- 3. Oben rechts auf „+“ → „New repository“. Name: cut · Public · „Create repository“.
- 4. Auf „uploading an existing file“ tippen → die 6 Dateien auswählen → „Commit changes“.
- 5. Im Repository: Settings → Pages → Source „Deploy from a branch“ → Branch „main“, Ordner „/ (root“) → Save.
- 6. 1–2 Minuten warten. Deine App liegt dann unter: https://DEIN-NAME.github.io/cut/
- 7. Die Adresse in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
+Tipp vorab: Repository umbenennen (Settings → General → Repository name → „Screentest“ → Rename).
+Dann lautet die Adresse https://elvisdervogel.github.io/Screentest/ statt …/FLIQ/.
 
-Danach startet CUT! wie eine App, im Vollbild und auch ohne Internet.
-Updates: einfach die neue index.html im Repository hochladen und die alte ersetzen.
-Hinweis: Ein öffentliches Repository und die Seite sind für jeden mit dem Link sichtbar.
+Hochladen (Safari, nicht die GitHub-App):
+ 1. github.com/elvisdervogel/Screentest öffnen → „+“ neben dem grünen „Code“-Button → „Upload files“.
+ 2. Alle 7 Dateien auswählen (gleichnamige alte Dateien werden ersetzt) → „Commit changes“.
+ 3. Einmalig: Settings → Pages → „Deploy from a branch“ → main → „/ (root)“ → Save.
+ 4. Nach 1–2 Minuten: https://elvisdervogel.github.io/Screentest/
+ 5. In Safari: Teilen → „Zum Home-Bildschirm“.
+
+Updates: nur die geänderten Dateien hochladen (meist index.html, bei neuen Filmbildern auch frames.js).
+Hinweis: Das Repository und die Seite sind öffentlich – jeder mit dem Link kann sie sehen.

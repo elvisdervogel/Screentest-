@@ -1,6 +1,6 @@
 {
- "name": "CUT! – The Movie Quiz",
- "short_name": "CUT!",
+ "name": "Screentest – The Movie Game",
+ "short_name": "Screentest",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
